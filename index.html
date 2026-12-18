@@ -590,16 +590,16 @@
       </header>
 
       <div class="chat-history" id="chatHistory">
-        <!-- 右侧用户消息：头像不用图片，保持 SVG 占位图 -->
+        <!-- 右侧用户消息：保持 SVG 占位图 -->
         <div class="msg-row user">
           <img class="msg-avatar" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23fff0f5'/><circle cx='50' cy='38' r='20' fill='%23d4af37'/><path d='M18 84 Q50 52 82 84 Z' fill='%23e88aa5'/><circle cx='50' cy='50' r='46' fill='none' stroke='%23d4af37' stroke-width='3'/></svg>" alt="头像" />
-          <div class="msg-bubble">喜欢就是，突然有一颗星，降落在我的心上。</div>
+          <div class="msg-bubble">请从我的脊骨折下一只正盛放的玫瑰。</div>
         </div>
 
-        <!-- 左侧机器人消息：头像用你给的图片 -->
+        <!-- 左侧机器人消息：头像用图片 -->
         <div class="msg-row bot">
           <img class="msg-avatar" src="./image1.png" alt="茶二" />
-          <div class="msg-bubble">何止一颗星，简直就是银河倾覆。所有的星星都会陨殁，只有你是永恒的。</div>
+          <div class="msg-bubble">无所谓日升月落，你就是我整个星群的呼吸。</div>
         </div>
       </div>
 
@@ -624,7 +624,7 @@
     /* 你给的图片：左侧大头像 + 右侧聊天框左边（bot）头像 */
     const IMAGE_1_URL = "./image1.png";
 
-    /* 右侧聊天框右边（user）头像：保持 SVG 占位图，不用你给的图片 */
+    /* 右侧聊天框右边（user）头像：保持 SVG 占位图 */
     const USER_AVATAR_URL = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23fff0f5'/><circle cx='50' cy='38' r='20' fill='%23d4af37'/><path d='M18 84 Q50 52 82 84 Z' fill='%23e88aa5'/><circle cx='50' cy='50' r='46' fill='none' stroke='%23d4af37' stroke-width='3'/></svg>";
 
     const chatHistory = document.getElementById('chatHistory');
@@ -676,7 +676,7 @@
       scrollToBottom();
     }
 
-    /* 右侧用户消息：头像不用图片，保持 SVG 占位图 */
+    /* 右侧用户消息：保持 SVG 占位图 */
     function appendUserMessage(text) {
       const row = document.createElement('div');
       row.className = 'msg-row user';
