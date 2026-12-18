@@ -6,7 +6,7 @@
   <title>茶二 · 约稿咨询</title>
   <style>
     :root {
-      /* 浅红粉、白、金为主，紫色点缀 */
+      /* 配色设置 */
       --bg-page: linear-gradient(135deg, #fff5f8 0%, #fde6ee 35%, #fdf4e3 70%, #f4e8ff 100%);
       --window-bg: rgba(255, 252, 253, 0.92);
       --window-border: #d4af37;
@@ -62,7 +62,7 @@
       border-radius: 16px;
     }
 
-    /* ================= 左侧第一列 ================= */
+    /* ================= 左侧 ================= */
     .sidebar {
       width: 310px;
       flex-shrink: 0;
@@ -197,7 +197,7 @@
       word-break: break-word;
     }
 
-    /* ================= 右侧主聊天列 ================= */
+    /* ================= 右侧 ================= */
     .chat-column {
       flex: 1;
       min-width: 0;
@@ -547,10 +547,10 @@
 <body>
 
   <div class="app-wrapper">
-    <!-- ================= 第一列：个人信息与联系区 ================= -->
+    <!-- ================= 左侧文本设置 ================= -->
     <aside class="sidebar">
       <div class="profile-area">
-        <!-- 左侧大头像：使用你给的图片 image1.png -->
+        <!-- 左侧大头像：image1.png -->
         <img class="avatar-large" id="image1-sidebar" src="image1.png" alt="茶二" />
         <div class="player-id-text" id="text1">茶二</div>
         <div class="player-number" id="text2">Chauncey</div>
@@ -571,7 +571,7 @@
         </div>
       </div>
 
-      <!-- 文本15：左侧底部灰色小字 -->
+      <!-- 文本15：左侧底部 -->
       <div class="sidebar-pps" id="text15">
         PPS.话比较少不是有情绪，单纯社恐。脾气其实还行请不要害怕，有问题都可以直接问<br>
         约稿默认接受相册最低水平。默认允许稿件展示及例图，默认私稿，自用随意。<br>
@@ -580,7 +580,7 @@
       </div>
     </aside>
 
-    <!-- ================= 右侧聊天列 ================= -->
+    <!-- ================= 右侧文本设置 ================= -->
     <main class="chat-column">
       <header class="chat-header">
         <div class="chat-header-info">
@@ -621,7 +621,7 @@
   <div class="toast" id="toast">已复制到剪贴板</div>
 
   <script>
-    /* 你给的图片：左侧大头像 + 右侧聊天框左边（bot）头像 */
+    /* 图片：左侧大头像 + 右侧聊天框左边（bot）头像 */
     const IMAGE_1_URL = "./image1.png";
 
     /* 右侧聊天框右边（user）头像：保持 SVG 占位图 */
@@ -664,7 +664,7 @@
       });
     }
 
-    /* 左侧机器人消息：头像用你给的图片 */
+    /* 左侧机器人消息：图片 */
     function appendBotMessage(htmlContent) {
       const row = document.createElement('div');
       row.className = 'msg-row bot';
